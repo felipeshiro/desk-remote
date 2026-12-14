@@ -1,7 +1,7 @@
 {
-  "version": "0.1.4",
-  "url": "https://felipeshiro.github.io/desk-remote/fw/plop-0.1.4.bin",
-  "size": 2730400,
-  "sha256": "5f3d0312f9ccafa67837dd75ba1ee46a15ace1456e519e61f05bbf49acb5af12",
-  "notes": "Fix dark screen, smoother memory use, no accidental taps while scrolling, daily morning message"
+  "version": "0.1.5",
+  "url": "https://felipeshiro.github.io/desk-remote/fw/plop-0.1.5.bin",
+  "size": 2731952,
+  "sha256": "5bd6c2b3bf5b6394de197f763138fc4cd43c6d031c9820c0c63f89d7abacfc21",
+  "notes": "Knob: one click = one volume step again; safer updates"
 }
