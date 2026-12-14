@@ -1,7 +1,7 @@
 {
-  "version": "0.1.1",
-  "url": "https://felipeshiro.github.io/desk-remote/fw/plop-0.1.1.bin",
-  "size": 2656976,
-  "sha256": "ded2432c4be0f4fcac6a9f5c6fa0c78ee363c6e2e2cfc8f010ed381feb178698",
-  "notes": "Test update"
+  "version": "0.1.2",
+  "url": "https://felipeshiro.github.io/desk-remote/fw/plop-0.1.2.bin",
+  "size": 2657184,
+  "sha256": "f6aa30b5f72cb415a00662b9b8b50509902a9f7dc9f61c54ab4d635b3d59ed39",
+  "notes": "Safer screen feed during updates and settings saves"
 }
