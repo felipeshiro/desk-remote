@@ -1,7 +1,7 @@
 {
-  "version": "0.1.2",
-  "url": "https://felipeshiro.github.io/desk-remote/fw/plop-0.1.2.bin",
-  "size": 2657184,
-  "sha256": "f6aa30b5f72cb415a00662b9b8b50509902a9f7dc9f61c54ab4d635b3d59ed39",
-  "notes": "Safer screen feed during updates and settings saves"
+  "version": "0.1.3",
+  "url": "https://felipeshiro.github.io/desk-remote/fw/plop-0.1.3.bin",
+  "size": 2730064,
+  "sha256": "2711a14c0ba8c66650944fc2b6917350532376eece5e659147700106edd3926f",
+  "notes": "Choose where music plays, smoother library, radar map with towns and plane photos, option to turn off window banners"
 }
