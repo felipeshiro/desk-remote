@@ -1,7 +1,7 @@
 {
-  "version": "0.1.6",
-  "url": "https://felipeshiro.github.io/desk-remote/fw/beta/plop-0.1.6.bin",
-  "size": 2733856,
-  "sha256": "9eec24fc44ec39b41f6ed66b1ab16a7a14cffa666dfdb5552716b7a75094af5d",
-  "notes": "Sleep button shows the right icon"
+  "version": "0.1.7",
+  "url": "https://felipeshiro.github.io/desk-remote/fw/beta/plop-0.1.7.bin",
+  "size": 2928048,
+  "sha256": "d868e93d91649bf7b7673b5f11f2c28f69f3e44e032e91354e5850ff0ad1b09e",
+  "notes": "Mail (Gmail), steadier screen"
 }
